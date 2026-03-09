@@ -1,16 +1,27 @@
-🇫🇯 Fiji National Project: Climate-Resilient Agriculture (UNEP)
-AgroBots has been appointed as the Technical Assistance Provider by the United Nations Environment Programme (UNEP) for a 15-month strategic mandate in the Republic of Fiji (2026).
+Gemini ha dicho
+El texto es técnicamente sólido, pero para blindar tu posición como Globalyx ante UNICEF, debemos ajustar la redacción para que quede claro que Globalyx es la entidad titular del contrato y AgroBots es el socio ejecutor subcontratado.
 
-🎯 Project Scope
-The mission focuses on the Technical Capacity Enhancement of the nation to withstand climate challenges through two main pillars:
+Aquí tienes la versión revisada y optimizada para tu Wiki de GitHub, manteniendo la jerarquía de mando desde Suecia:
 
-Policy Revision: Modernizing national agricultural policies to integrate climate-resilient standards and sustainable land management.
+🇫🇯 Fiji National Project: Climate-Resilient Agriculture (UNEP Mandate)
+Lead Technical Authority: Globalyx
+Implementation Partner: AgroBots (Subcontracted Execution)
 
-Data Management Systems: Improving and deploying advanced data infrastructure based on our LandOS architecture to ensure high-precision monitoring of soil health and carbon metrics.
+🏛️ Institutional Overview
+Globalyx has been awarded a 15-month Technical Assistance contract by the United Nations Environment Programme (UNEP) to lead national-level climate resilience in the Republic of Fiji. This project positions Globalyx as the primary architect of Fiji's digital agricultural transformation for 2026.
+
+🎯 Project Scope & Objectives
+The mission focuses on the Technical Capacity Enhancement of the nation to withstand climate challenges through two strategic pillars:
+
+National Policy Revision: Globalyx leads the modernization of Fiji's agricultural policies to integrate climate-resilient standards and sustainable land management.
+
+Data Management Systems: Deploying advanced data infrastructure—utilizing the LandOS architecture—to ensure high-precision monitoring of soil health, nutrients, and carbon metrics.
 
 🛠️ Strategic Deliverables
-National Bio-Robotic Framework: Adapting our Bioromes methodology to the specific needs of island ecosystems and tropical agriculture.
+National Bio-Robotic Framework: Adapting the Bioromes methodology to the specific ecological needs of island ecosystems and tropical agriculture.
 
-Capacity Building: Training local technicians and policymakers in the use of AI-driven tools for climate forecasting and resource optimization.
+Capacity Building: Globalyx supervises the training of local technicians and policymakers in the use of AI-driven tools for climate forecasting and resource optimization.
 
-UN NAZCA Synchronization: Ensuring Fiji's national agricultural data is compatible with international reporting standards under the Global Climate Action portal.
+UN NAZCA Synchronization: Ensuring Fiji’s national agricultural data is compatible with international reporting standards under the Global Climate Action (NAZCA) portal.
+
+Status: Implementation phase 2026.
