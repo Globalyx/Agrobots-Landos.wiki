@@ -1,13 +1,27 @@
-🏆 Awards, Global Recognition & UN AffiliationsAgroBots is a leading innovation ecosystem in the field of autonomous land management, recognized for its technical excellence and its commitment to global climate action.
+🏆 Awards, Recognition & UN Affiliations
+AgroBots is an internationally recognized leader in climate-resilient agriculture, serving as an official Technical Assistance Provider for the United Nations.
 
-🇺🇳 UN NAZCA & Climate Living Lab MembershipAgroBots is a core project within the Global Climate Living Lab initiative.UN NAZCA Recognition: Our project is officially registered and recognized through the United Nations Global Climate Action (NAZCA) portal.
+🏛️ UNEP Technical Assistance Mandate (Fiji, 2026 – 15 Months)
+AgroBots has been awarded the contract by the United Nations Environment Programme (UNEP) to provide:
+"Technical capacity enhancement for climate-resilient agriculture through the revision of national policies and the improvement of data management systems in Fiji."
 
-Global Alignment: This membership ensures our LandOS and Bioromes methodologies for territorial regeneration are consistent with international climate goals.
+Duration: 15 months of strategic implementation starting in 2026.
 
-Auditable Impact: Being part of this UN-linked network reinforces our commitment to providing verifiable, high-precision environmental data.🇪🇺 AI Europe 2025 AwardWinner of the Innovation in Artificial Intelligence for Agriculture prize.The Achievement: Recognized as the most innovative AI solution for regenerative agriculture in Europe.
+Objective: Modernize Fiji's national agricultural data infrastructure and align local policies with global climate resilience standards.
 
-Technical Validation: Our optimization engine was praised for its ability to aggregate and normalize data from diverse sources (IoT, drones, and satellites) to drive autonomous field execution.
+Institutional Impact: This mandate positions AgroBots as a key architect in the digital transformation of national environmental policies under the UNEP framework.
 
-🥉 Guatemala Tech Challenge (Microsoft)Awarded 3rd Place in the National Tech Challenge sponsored by Microsoft and the Chamber of Commerce.
+🇺🇳 UN NAZCA & Climate Living Lab Membership
+AgroBots is a core project within the Global Climate Living Lab initiative.
 
-Market Proof: This recognition validated the scalability of our Terrain Management as a Service (TMaaS) model and its potential to reduce operational costs by up to 15-40%.
+UN NAZCA Recognition: Officially registered and recognized under the United Nations Global Climate Action (NAZCA) portal.
+
+Global Standards: Our Bioromes and data models are synchronized with the transparency and reporting requirements of the UN climate agenda.
+
+🇪🇺 AI Europe 2025 Award
+Winner of the Innovation in Artificial Intelligence for Agriculture prize.
+
+The Technology: Recognized as the top European AI solution for its ability to optimize resource use and drive regenerative agricultural practices.
+
+🥉 Guatemala Tech Challenge (Microsoft)
+3rd Place winner, validating the scalability of the TMaaS (Terrain Management as a Service) model in diverse geographical contexts.
