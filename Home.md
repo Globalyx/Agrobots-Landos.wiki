@@ -22,8 +22,8 @@ Welcome to the official technical repository for **AgroBots**, a specialized div
 
 ## 👥 Leadership Team
 * [cite_start]**Reuven Farchi**: Solutions Architect & Technical Lead. [cite: 136, 137]
-* [cite_start]**María José Azurdia**: Agribusiness Leader. [cite: 144, 145]
-* [cite_start]**Carolina Hedman**: Industrial Strategist & Climate Pact Ambassador. [cite: 140, 141, 143]
+*  Agribusiness Leader. 
+* [cite_start]**Carolina Hedman**: Industrial Strategist 
 
 ---
 **Organization:** Globalyx  
